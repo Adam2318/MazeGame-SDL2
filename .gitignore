@@ -1,0 +1,8 @@
+jeu
+*.o
+
+.DS_Store
+Thumbs.db
+
+.vscode/
+*.swp
